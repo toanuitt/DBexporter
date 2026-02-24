@@ -1,0 +1,4 @@
+D:\Visual_Studio\DBExporter\DBExporter.DatabaseWriter.Abstractions\obj\Debug\net10.0\DBExporter.DatabaseWriter.Abstractions.GeneratedMSBuildEditorConfig.editorconfig
+D:\Visual_Studio\DBExporter\DBExporter.DatabaseWriter.Abstractions\obj\Debug\net10.0\DBExporter.DatabaseWriter.Abstractions.AssemblyInfoInputs.cache
+D:\Visual_Studio\DBExporter\DBExporter.DatabaseWriter.Abstractions\obj\Debug\net10.0\DBExporter.DatabaseWriter.Abstractions.AssemblyInfo.cs
+D:\Visual_Studio\DBExporter\DBExporter.DatabaseWriter.Abstractions\obj\Debug\net10.0\DBExporter.DatabaseWriter.Abstractions.csproj.CoreCompileInputs.cache

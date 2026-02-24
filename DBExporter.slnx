@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/Test/">
+    <Project Path="ParameterUnitTest.cs/ParameterUnitTest.cs.csproj" />
+  </Folder>
+  <Project Path="DBExporter.DatabaseBuilders.SqlServer/DBExporter.DatabaseBuilders.SqlServer.csproj" />
+  <Project Path="DBExporter.DatabaseBuilders/DBExporter.DatabaseBuilders.csproj" />
+  <Project Path="DBExporter.DatabaseObjects/DBExporter.DatabaseObjects.csproj" />
+  <Project Path="DBExporter.DatabaseWriter.Abstractions/DBExporter.DatabaseWriter.Abstractions.csproj" />
+  <Project Path="DBExporter.DatabaseWriter.Csv/DBExporter.DatabaseWriter.Csv.csproj" />
+  <Project Path="DBExporter.Options/DBExporter.Options.csproj" />
+  <Project Path="DBExporter/DBExporter.csproj" />
+</Solution>

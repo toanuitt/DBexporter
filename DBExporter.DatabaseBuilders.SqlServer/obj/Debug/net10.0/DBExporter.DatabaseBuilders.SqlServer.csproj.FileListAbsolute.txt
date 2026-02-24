@@ -1,0 +1,5 @@
+D:\Visual_Studio\DBExporter\DBExporter.DatabaseBuilders.SqlServer\obj\Debug\net10.0\DBExporter.DatabaseBuilders.SqlServer.csproj.AssemblyReference.cache
+D:\Visual_Studio\DBExporter\DBExporter.DatabaseBuilders.SqlServer\obj\Debug\net10.0\DBExporter.DatabaseBuilders.SqlServer.GeneratedMSBuildEditorConfig.editorconfig
+D:\Visual_Studio\DBExporter\DBExporter.DatabaseBuilders.SqlServer\obj\Debug\net10.0\DBExporter.DatabaseBuilders.SqlServer.AssemblyInfoInputs.cache
+D:\Visual_Studio\DBExporter\DBExporter.DatabaseBuilders.SqlServer\obj\Debug\net10.0\DBExporter.DatabaseBuilders.SqlServer.AssemblyInfo.cs
+D:\Visual_Studio\DBExporter\DBExporter.DatabaseBuilders.SqlServer\obj\Debug\net10.0\DBExporter.DatabaseBuilders.SqlServer.csproj.CoreCompileInputs.cache
